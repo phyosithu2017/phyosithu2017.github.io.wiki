@@ -1,0 +1,3 @@
+Welcome to the phyosithu2017.github.io wiki!
+
+မြန်မာစာကိုပြည်ထောင်စု font  ဖြင့်ဖတ်နိုင်ပါတယ်...
